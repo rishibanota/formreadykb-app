@@ -24,7 +24,11 @@ Get the latest Android APK from the [Releases](https://github.com/rishibanota/fo
 
 **[Download FormReady KB APK](https://github.com/rishibanota/formreadykb-app/releases/latest/download/FormReadyKB-v1.0.0.apk)**
 
-Also coming soon to the Amazon Appstore for Fire devices.
+**Official Amazon Appstore (LIVE):** [Get FormReady KB on Amazon Appstore](https://www.amazon.com/dp/B0HTKHC76D)
+
+**itch.io Direct APK:** https://rishigamer20062.itch.io/formready-kb
+
+**Video Walkthrough:** https://www.youtube.com/watch?v=hvmdUKVeBSc
 
 ## Notes
 
