@@ -1,5 +1,7 @@
 # FormReady KB
 
+[![Listed in ToolIndex](https://toolindex.org/badges/toolindex.svg)](https://toolindex.org/)
+
 Resize photos, signatures and PDFs to the **exact KB limits and dimensions** that exam and job form portals demand — SSC, UPSC, IBPS, banking, university and government application forms — completely on-device.
 
 ## Screenshots
